@@ -1,3 +1,5 @@
+AllowedAPKSigningKeys:
+    - 8e37ece9dd1d16b340fc6d92124256c0ff0a3c09fce14446cf4b1c1de804a673
 AuthorName: LyzardKing
 Categories:
     - Reading
@@ -19,5 +21,3 @@ Name: CalibreBoxNew
 SourceCode: https://github.com/LyzardKing/CalibreBoxNew
 Summary: ""
 WebSite: ""
-AllowedAPKSigningKeys:
-  - 8e37ece9dd1d16b340fc6d92124256c0ff0a3c09fce14446cf4b1c1de804a673

@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1797375988000,
+    "timestamp": 1797376630000,
     "version": 20002,
     "name": "Galileo's F-Droid Repository",
     "icon": "icon.png",
@@ -28,6 +28,9 @@
       "lastUpdated": 1768989417000
     },
     {
+      "allowedAPKSigningKeys": [
+        "8e37ece9dd1d16b340fc6d92124256c0ff0a3c09fce14446cf4b1c1de804a673"
+      ],
       "authorName": "LyzardKing",
       "categories": [
         "Reading"
@@ -38,7 +41,7 @@
       "license": "MIT",
       "name": "CalibreBoxNew",
       "sourceCode": "https://github.com/LyzardKing/CalibreBoxNew",
-      "added": 1767948099000,
+      "added": 1793040461000,
       "packageName": "com.example.calibreboxnew",
       "lastUpdated": 1797375980000
     },
@@ -117,52 +120,6 @@
       }
     ],
     "com.example.calibreboxnew": [
-      {
-        "added": 1768016896000,
-        "apkName": "calibreboxnew_v1.0.1.apk",
-        "hash": "3190491a98daab7d47485c2ba65f8a5d689fce00faecea036a1ced7d3fbffa97",
-        "hashType": "sha256",
-        "minSdkVersion": 26,
-        "nativecode": [
-          "arm64-v8a",
-          "armeabi-v7a",
-          "x86",
-          "x86_64"
-        ],
-        "packageName": "com.example.calibreboxnew",
-        "sig": "5c0719372ad15acc7bcea67fe7ddeef6",
-        "signer": "89b59afa6aae2c55b3ecdfb64f50d96717c852c564a40f44817f18016271ebd7",
-        "size": 2099654,
-        "targetSdkVersion": 36,
-        "uses-permission": [
-          [
-            "android.permission.INTERNET",
-            null
-          ],
-          [
-            "android.permission.ACCESS_NETWORK_STATE",
-            null
-          ],
-          [
-            "android.permission.WAKE_LOCK",
-            null
-          ],
-          [
-            "android.permission.RECEIVE_BOOT_COMPLETED",
-            null
-          ],
-          [
-            "android.permission.FOREGROUND_SERVICE",
-            null
-          ],
-          [
-            "com.example.calibreboxnew.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
-            null
-          ]
-        ],
-        "versionCode": 10001,
-        "versionName": "1.0.1"
-      },
       {
         "added": 1797375980000,
         "apkName": "calibreboxnew_v1.4.2.apk",
@@ -378,244 +335,6 @@
         ],
         "versionCode": 10301,
         "versionName": "1.3.1"
-      },
-      {
-        "added": 1767948099000,
-        "apkName": "calibreboxnew_v0.1.4.apk",
-        "hash": "73b0d6565002162ca619a059f9cc34dd494b6f063c8ddf7fe944b6704a5be0dd",
-        "hashType": "sha256",
-        "minSdkVersion": 26,
-        "nativecode": [
-          "arm64-v8a",
-          "armeabi-v7a",
-          "x86",
-          "x86_64"
-        ],
-        "packageName": "com.example.calibreboxnew",
-        "sig": "bedd39139611e03992964a99bc9b1215",
-        "signer": "96005abdfb09da79702e4a280052fcc4451fbf05cb02b513dd7902636ee5fcc5",
-        "size": 2099650,
-        "targetSdkVersion": 36,
-        "uses-permission": [
-          [
-            "android.permission.INTERNET",
-            null
-          ],
-          [
-            "android.permission.ACCESS_NETWORK_STATE",
-            null
-          ],
-          [
-            "android.permission.WAKE_LOCK",
-            null
-          ],
-          [
-            "android.permission.RECEIVE_BOOT_COMPLETED",
-            null
-          ],
-          [
-            "android.permission.FOREGROUND_SERVICE",
-            null
-          ],
-          [
-            "com.example.calibreboxnew.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
-            null
-          ]
-        ],
-        "versionCode": 1,
-        "versionName": "1.0"
-      },
-      {
-        "added": 1767948099000,
-        "apkName": "calibreboxnew_v0.1.3.apk",
-        "hash": "9c441503d730301076460ce6c3b7668ce1dfee6c4be60b6cecd16df4d6c71969",
-        "hashType": "sha256",
-        "minSdkVersion": 26,
-        "nativecode": [
-          "arm64-v8a",
-          "armeabi-v7a",
-          "x86",
-          "x86_64"
-        ],
-        "packageName": "com.example.calibreboxnew",
-        "sig": "0ef7f1a0d624b31de2d67f21171ae696",
-        "signer": "98da19c1e9e3d558c8e501cec68bc92a36d4c28e2731ea0cda78bf1017971214",
-        "size": 2099630,
-        "targetSdkVersion": 36,
-        "uses-permission": [
-          [
-            "android.permission.INTERNET",
-            null
-          ],
-          [
-            "android.permission.ACCESS_NETWORK_STATE",
-            null
-          ],
-          [
-            "android.permission.WAKE_LOCK",
-            null
-          ],
-          [
-            "android.permission.RECEIVE_BOOT_COMPLETED",
-            null
-          ],
-          [
-            "android.permission.FOREGROUND_SERVICE",
-            null
-          ],
-          [
-            "com.example.calibreboxnew.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
-            null
-          ]
-        ],
-        "versionCode": 1,
-        "versionName": "1.0"
-      },
-      {
-        "added": 1768484856000,
-        "apkName": "calibreboxnew_v1.2.3.apk",
-        "hash": "e2aaa1feaf3b1e61e46c411037bd8429fe8c0f57bf36afdd4a1a5767a917689d",
-        "hashType": "sha256",
-        "minSdkVersion": 26,
-        "nativecode": [
-          "arm64-v8a",
-          "armeabi-v7a",
-          "x86",
-          "x86_64"
-        ],
-        "packageName": "com.example.calibreboxnew",
-        "sig": "1a41c323de40163f719d0e4be4087291",
-        "signer": "ad0767f404e9196a9aa84d523050407ffed77acb6ef4d87d48e101364173ca2e",
-        "size": 2099650,
-        "targetSdkVersion": 36,
-        "uses-permission": [
-          [
-            "android.permission.INTERNET",
-            null
-          ],
-          [
-            "android.permission.ACCESS_NETWORK_STATE",
-            null
-          ],
-          [
-            "android.permission.WAKE_LOCK",
-            null
-          ],
-          [
-            "android.permission.RECEIVE_BOOT_COMPLETED",
-            null
-          ],
-          [
-            "android.permission.FOREGROUND_SERVICE",
-            null
-          ],
-          [
-            "com.example.calibreboxnew.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
-            null
-          ]
-        ],
-        "versionCode": 10002,
-        "versionName": "1.2.3"
-      },
-      {
-        "added": 1793037160000,
-        "apkName": "calibreboxnew_v1.3.0.apk",
-        "hash": "5d2b7e145932017fbb5c7524ffa82ed559655176e7e660511a85d132940da95a",
-        "hashType": "sha256",
-        "minSdkVersion": 26,
-        "nativecode": [
-          "arm64-v8a",
-          "armeabi-v7a",
-          "x86",
-          "x86_64"
-        ],
-        "packageName": "com.example.calibreboxnew",
-        "sig": "73148379bb6a4b0e88792b6905ebff2c",
-        "signer": "ec7e6531a74f5d3c86cc456ad55841586ebaaae4bce1e7572315aa693fe3a362",
-        "size": 2099702,
-        "targetSdkVersion": 36,
-        "uses-permission": [
-          [
-            "android.permission.INTERNET",
-            null
-          ],
-          [
-            "android.permission.ACCESS_NETWORK_STATE",
-            null
-          ],
-          [
-            "android.permission.WRITE_EXTERNAL_STORAGE",
-            28
-          ],
-          [
-            "android.permission.WAKE_LOCK",
-            null
-          ],
-          [
-            "android.permission.RECEIVE_BOOT_COMPLETED",
-            null
-          ],
-          [
-            "android.permission.FOREGROUND_SERVICE",
-            null
-          ],
-          [
-            "com.example.calibreboxnew.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
-            null
-          ],
-          [
-            "android.permission.READ_EXTERNAL_STORAGE",
-            28
-          ]
-        ],
-        "versionCode": 10300,
-        "versionName": "1.3.0"
-      },
-      {
-        "added": 1768484219000,
-        "apkName": "calibreboxnew_v1.2.2.apk",
-        "hash": "93c7294442f3f353c05cefac5fa520299ad9eb756117381aa7176bf158e7e31b",
-        "hashType": "sha256",
-        "minSdkVersion": 26,
-        "nativecode": [
-          "arm64-v8a",
-          "armeabi-v7a",
-          "x86",
-          "x86_64"
-        ],
-        "packageName": "com.example.calibreboxnew",
-        "sig": "c1f4f5ebf3e16028ca49b9573bb4c85e",
-        "signer": "fb8e0fcf085ad70de42d468b02c98fd0f4b40b6663ba933e89b7f6d64efaf60b",
-        "size": 2099650,
-        "targetSdkVersion": 36,
-        "uses-permission": [
-          [
-            "android.permission.INTERNET",
-            null
-          ],
-          [
-            "android.permission.ACCESS_NETWORK_STATE",
-            null
-          ],
-          [
-            "android.permission.WAKE_LOCK",
-            null
-          ],
-          [
-            "android.permission.RECEIVE_BOOT_COMPLETED",
-            null
-          ],
-          [
-            "android.permission.FOREGROUND_SERVICE",
-            null
-          ],
-          [
-            "com.example.calibreboxnew.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
-            null
-          ]
-        ],
-        "versionCode": 3,
-        "versionName": "1.2.2"
       }
     ],
     "org.lyzardking.kalibrebox": [
