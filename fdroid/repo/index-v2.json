@@ -14,7 +14,7 @@
       }
     },
     "address": "https://raw.githubusercontent.com/LyzardKing/fdroid/refs/heads/main/fdroid/repo",
-    "timestamp": 1797374888000,
+    "timestamp": 1797375988000,
     "categories": {
       "Reading": {
         "name": {
@@ -101,7 +101,7 @@
         "categories": [
           "Reading"
         ],
-        "lastUpdated": 1797374881000,
+        "lastUpdated": 1797375980000,
         "license": "MIT",
         "sourceCode": "https://github.com/LyzardKing/CalibreBoxNew",
         "authorName": "LyzardKing",
@@ -157,6 +157,61 @@
               },
               {
                 "name": "com.example.calibreboxnew.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              }
+            ]
+          }
+        },
+        "10b4263aef26ae0e85b754f19ddc039ef652ac0db6bbd0e98120131c74962f50": {
+          "added": 1797375980000,
+          "file": {
+            "name": "/calibreboxnew_v1.4.2.apk",
+            "sha256": "10b4263aef26ae0e85b754f19ddc039ef652ac0db6bbd0e98120131c74962f50",
+            "size": 2516965
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a",
+              "armeabi-v7a",
+              "x86",
+              "x86_64"
+            ],
+            "versionName": "1.4.2",
+            "versionCode": 10402,
+            "usesSdk": {
+              "minSdkVersion": 26,
+              "targetSdkVersion": 37
+            },
+            "signer": {
+              "sha256": [
+                "8e37ece9dd1d16b340fc6d92124256c0ff0a3c09fce14446cf4b1c1de804a673"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              },
+              {
+                "name": "android.permission.WAKE_LOCK"
+              },
+              {
+                "name": "android.permission.RECEIVE_BOOT_COMPLETED"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "com.example.calibreboxnew.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
               }
             ]
           }
