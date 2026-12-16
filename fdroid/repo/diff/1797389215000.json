@@ -1,0 +1,14 @@
+{
+  "repo": {
+    "timestamp": 1797389219000
+  },
+  "packages": {
+    "com.example.calibreboxnew": {
+      "versions": {
+        "5fa84b7cd79b0bdba0775db62322a3445e5df42c2396140306d696b8c63f3db8": {
+          "releaseChannels": null
+        }
+      }
+    }
+  }
+}
